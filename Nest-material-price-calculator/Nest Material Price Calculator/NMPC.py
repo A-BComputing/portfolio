@@ -188,7 +188,7 @@ if __name__ == '__main__':
     print("Total square inches of nest space: ", total_square_inches)
     total_material_cost = total_square_inches * thickness * weight_per_square_inch * price_per_pound
     print("\nTotal material cost for ", assembly_qty, " assemblies: $", total_material_cost)
-    per_unit_cost =  total_material_cost / assembly_qty
+    per_unit_cost = total_material_cost / float(assembly_qty)
     print("Per unit material cost: $", per_unit_cost, "\n")
 
 
